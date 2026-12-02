@@ -1,3 +1,3 @@
 # EDA Project
 
-Exploratory Data Analysis projects from the Python for AI course: what makes a diamond expensive (diamonds dataset) and how the 3 penguin species differ (penguins dataset).
+Exploratory Data Analysis project from the Python for AI course: how the 3 penguin species differ (penguins dataset).
